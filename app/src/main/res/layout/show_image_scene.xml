@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FCC9E0">
+
+    <include
+        android:id="@+id/header"
+        layout="@layout/header_scene"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <TextView
+        android:id="@+id/tv_libImage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="60dp"
+        android:text="Thư viện/Ảnh"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        android:textStyle="bold
+"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <ImageView
+        android:layout_width="240dp"
+        android:layout_height="240dp"
+        android:layout_marginTop="52dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:id ="@+id/iv_image"
+        android:src=""
+        android:scaleType="fitCenter"
+        android:background="@drawable/rectangle_shape_15"
+        android:backgroundTint="#C52F2F"
+        app:layout_constraintTop_toBottomOf="@+id/tv_libImage" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/iv_image"
+        android:id="@+id/tv_username"
+        android:text="HauHau"
+        android:textStyle="bold"
+        android:textSize="17sp"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_username"
+        android:id="@+id/tv_timeImage"
+        android:text="1 ngày trước"
+        android:textColor="#666565"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:layout_marginTop="5dp"/>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:gravity="center_horizontal"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_timeImage">
+
+        <ImageButton
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:id="@+id/bt_lib"
+            android:src ="@drawable/libInImage_icon"
+            android:scaleType="fitCenter"
+            android:background="@android:color/transparent"/>
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:layout_marginLeft="20dp"
+            android:id="@+id/bt_camera"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center|bottom"
+            android:layout_marginBottom="10dp"
+            app:srcCompat="@drawable/camera_icon"
+            app:tint="@null"
+            app:fabSize="normal"
+            app:borderWidth="30dp"
+            app:strokeColor="@color/black"
+            app:strokeWidth="20dp"/>
+
+        <ImageButton
+            android:layout_marginLeft="20dp"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:id="@+id/bt_delete"
+            android:src ="@drawable/delete_icon"
+            android:scaleType="fitCenter"
+            android:background="@android:color/transparent"/>
+
+
+
+
+    </LinearLayout>
+
+    <include
+        layout="@layout/footer_scene"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

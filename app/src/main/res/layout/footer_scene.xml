@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:background="@drawable/rectangle_shape_30">
+
+    <ImageButton
+        android:id="@+id/btn_plan"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="4dp"
+        android:background="@drawable/plan_icon" />
+
+    <ImageButton
+        android:id="@+id/btn_messenger"
+        android:layout_width="32dp"
+        android:layout_height="37dp"
+        android:layout_marginStart="16dp"
+        android:background="@drawable/messenger_icon" />
+    <ImageButton
+        android:id="@+id/btn_home"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="12dp"
+        android:background="@drawable/home_icon" />
+
+
+    <ImageButton
+        android:id="@+id/btn_game"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/game_icon" />
+
+    <ImageButton
+        android:id="@+id/btn_setting"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/setting_icon" />
+
+
+</LinearLayout>
